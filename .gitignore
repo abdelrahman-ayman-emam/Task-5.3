@@ -7,7 +7,6 @@ dist/
 .parcel-cache/
 
 # Environment variables
-.env
 
 
 # Log files
@@ -30,3 +29,4 @@ Thumbs.db
 # Server-side specific ignores (if server is in a subfolder)
 server/node_modules/
 server/build/
+config.bat
